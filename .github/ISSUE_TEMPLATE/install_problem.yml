@@ -1,0 +1,20 @@
+name: Installation problem
+description: Get help with installation.
+title: "[Install]: "
+labels: ["installation"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS
+        - Windows
+        - Linux
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+
